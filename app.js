@@ -5,6 +5,8 @@ import cors from 'cors';
 import { connectDatabase } from './src/config/database.js';
 import studentRoutes from './src/routes/student.routes.js';
 import profileRoutes from './src/routes/profile.routes.js';
+import courseRoutes from './src/routes/course.routes.js';
+import enrollmentRoutes from './src/routes/enrollment.routes.js';
 
 dotenv.config();
 
@@ -21,6 +23,8 @@ app.get('/', (req, res) => {
 
 app.use('/api/students', studentRoutes);
 app.use('/api/profiles', profileRoutes);
+app.use('/api/courses', courseRoutes);
+app.use('/api/enrollments', enrollmentRoutes);
 
 connectDatabase()
   .then(() => {
