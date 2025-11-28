@@ -3,6 +3,8 @@ import dotenv from 'dotenv';
 import morgan from 'morgan';
 import cors from 'cors';
 import { connectDatabase } from './src/config/database.js';
+import studentRoutes from './src/routes/student.routes.js';
+import profileRoutes from './src/routes/profile.routes.js';
 
 dotenv.config();
 
@@ -16,6 +18,9 @@ app.use(express.json());
 app.get('/', (req, res) => {
   res.json({ message: 'API MongoDB + Mongoose - Practica' });
 });
+
+app.use('/api/students', studentRoutes);
+app.use('/api/profiles', profileRoutes);
 
 connectDatabase()
   .then(() => {
