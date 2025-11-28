@@ -1,0 +1,20 @@
+{
+  "name": "mongoose-augusto-fabricio",
+  "version": "1.0.0",
+  "lockfileVersion": 3,
+  "requires": true,
+  "author": "",
+  "description": "Practica de MongoDB y Mongoose - CRUD con relaciones y eliminacion logica",
+  "keywords": [],
+  "license": "MIT",
+  "main": "app.js",
+  "type": "module",
+  "packages": {},
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "scripts": {
+    "dev": "nodemon app.js",
+    "start": "node app.js"
+  }
+}
